@@ -1,7 +1,7 @@
 # Collection of useful Information around alleged malware "Powershell Windows Toolbox"
 
 
-## Information for users
+## Informations for users of "Powershell Windows Toolbox"
 
 ## Technical details and analysis
 
