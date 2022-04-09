@@ -6,7 +6,7 @@ But it seems "Powershell Windows Toolbox" isn't as simple as one might think at 
 
 Even worse "Powershell Windows Toolbox" is going to great lengths to hide many of its functions from prying eyes. It's using a couple of techniques well known from malware.
 
-At the moment it's not totally clear what else "Powershell Windows Toolbox" is doing under the hood, it is strongly recommend to refrain from using "Powershell Windows Toolbox".
+At the moment it's not totally clear what else "Powershell Windows Toolbox" is doing under the hood and it is strongly recommend to refrain from using "Powershell Windows Toolbox".
 
 If you already installed and used "Powershell Windows Toolbox" read here: Informations for users of "Powershell Windows Toolbox"
 
