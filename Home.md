@@ -8,6 +8,6 @@ Even worse "Powershell Windows Toolbox" is going to great lengths to hide many o
 
 At the moment it's not totally clear what else "Powershell Windows Toolbox" is doing under the hood therefore it is strongly recommend to refrain from using "Powershell Windows Toolbox".
 
-If you already installed and used "Powershell Windows Toolbox" read here: [Informations for users of "Powershell Windows Toolbox"](Information-for-users)
+**If you already installed and used "Powershell Windows Toolbox" read here: [Informations for users of "Powershell Windows Toolbox"](Information-for-users)**
 
-For more technical details read here: [Technical details and analysis](Technical-details-and-analysis)
+**For more technical details read here: [Technical details and analysis](Technical-details-and-analysis)**
