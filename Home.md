@@ -1,6 +1,6 @@
-# Sammlung wichtiger Informationen rund um die "Powershell Windows Toolbox"
+# Collection of useful Information around alleged malware "Powershell Windows Toolbox"
 
 
-## Informationen für Betroffene (Anwender)
+## Information for users
 
-## Technische Details und Analyse
+## Technical details and analysis
